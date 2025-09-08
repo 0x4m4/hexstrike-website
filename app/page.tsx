@@ -384,7 +384,7 @@ export default function HomePage() {
       <section className="py-20 px-4 text-center">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-5xl font-bold text-red-500 mb-12 font-mono tracking-wider">
-            <span className="drop-shadow-[0_0_10px_rgba(239,68,68,0.8)]">REPO LINK</span>
+            <span className="drop-shadow-[0_0_10px_rgba(239,68,68,0.8)]">Open Source Version</span>
           </h2>
           
           <a 
