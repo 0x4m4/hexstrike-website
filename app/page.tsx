@@ -111,8 +111,8 @@ export default function HomePage() {
       </div>
 
       {/* Background Effects */}
-      <div className="fixed inset-0 bg-[linear-gradient(rgba(220,38,38,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(220,38,38,0.05)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
-      <div className="fixed inset-0 bg-gradient-radial from-red-900/10 via-transparent to-transparent"></div>
+      <div className="fixed inset-0 bg-[linear-gradient(rgba(220,38,38,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(220,38,38,0.05)_1px,transparent_1px)] bg-[size:50px_50px] pointer-events-none"></div>
+      <div className="fixed inset-0 bg-gradient-radial from-red-900/10 via-transparent to-transparent pointer-events-none"></div>
 
       {/* Hero Section */}
       <section className="min-h-screen relative overflow-hidden">
@@ -218,7 +218,7 @@ export default function HomePage() {
           >
             <span className="text-red-400 font-semibold">AI-BASED OFFENSIVE SECURITY TOOL</span>
             <br />
-            <span className="text-red-500 text-base">v7.0 Major Release Coming Soon</span>
+            <span className="text-red-500 text-base">Open Source Version!</span>
           </p>
 
           <div
@@ -381,8 +381,12 @@ export default function HomePage() {
       </section>
 
       {/* GitHub Section */}
-      <section className="py-16 px-4 text-center">
+      <section className="py-20 px-4 text-center">
         <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl md:text-5xl font-bold text-red-500 mb-12 font-mono tracking-wider">
+            <span className="drop-shadow-[0_0_10px_rgba(239,68,68,0.8)]">REPO LINK</span>
+          </h2>
+          
           <a 
             href="https://github.com/0x4m4/hexstrike-ai" 
             target="_blank" 
@@ -398,6 +402,78 @@ export default function HomePage() {
               <div className="text-sm font-mono text-red-500/70">Open Source Repository</div>
             </div>
           </a>
+        </div>
+      </section>
+
+      {/* Official Sponsor Section */}
+      <section className="py-20 px-4 bg-red-900/5 relative z-10">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-3xl md:text-5xl font-bold text-red-500 text-center mb-16 font-mono tracking-wider">
+            <span className="drop-shadow-[0_0_10px_rgba(239,68,68,0.8)]">OFFICIAL SPONSOR</span>
+          </h2>
+
+          <div className="text-center mb-12 relative z-20">
+            <a 
+              href="https://leak-check.net" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="inline-block group hover:scale-105 transition-transform duration-300 cursor-pointer relative z-30"
+              style={{ pointerEvents: 'auto' }}
+            >
+              <h3 className="text-2xl md:text-3xl font-bold text-red-400 mb-6 font-mono group-hover:text-red-300 transition-colors select-text">
+                LeaksAPI
+              </h3>
+            </a>
+            
+            <div className="mb-6 relative z-20">
+              <p className="text-red-300 font-mono text-lg leading-relaxed max-w-3xl mx-auto select-text">
+                LeaksAPI is an API that allows you to quickly discover if a user has been involved in a database or credentials leak or breach, helping protect users and enhance security systems worldwide.
+              </p>
+            </div>
+          </div>
+
+          {/* Images Side by Side */}
+          <div className="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 mb-12">
+            {/* Logo */}
+            <div className="flex-shrink-0">
+              <a 
+                href="https://rapidapi.com/ttp-today-ttp-today-default/api/leaksapi" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="block group"
+              >
+                <div className="bg-red-900/10 border border-red-500/20 rounded-lg p-6 hover:bg-red-900/20 hover:border-red-500/40 transition-all duration-300 group-hover:shadow-[0_0_30px_rgba(220,38,38,0.3)]">
+                  <Image
+                    src="/leaksapi-logo-new.png"
+                    alt="LeaksAPI Logo"
+                    width={300}
+                    height={180}
+                    className="w-auto h-32 md:h-40 group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+              </a>
+            </div>
+
+            {/* Banner */}
+            <div className="flex-shrink-0">
+              <a 
+                href="https://rapidapi.com/ttp-today-ttp-today-default/api/leaksapi" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="block group"
+              >
+                <div className="bg-red-900/10 border border-red-500/20 rounded-lg p-6 hover:bg-red-900/20 hover:border-red-500/40 transition-all duration-300 group-hover:shadow-[0_0_30px_rgba(220,38,38,0.3)] overflow-hidden">
+                  <Image
+                    src="/leaksapi-banner.png"
+                    alt="LeaksAPI - Got Leaked? Dark Web Leaks Checker"
+                    width={500}
+                    height={150}
+                    className="w-auto h-32 md:h-40 group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
