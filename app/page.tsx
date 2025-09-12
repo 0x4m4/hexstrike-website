@@ -481,7 +481,7 @@ export default function HomePage() {
       <footer className="py-8 px-4 border-t border-red-500/20 bg-red-900/5">
         <div className="max-w-6xl mx-auto text-center">
           <p className="text-red-800 font-mono text-sm">
-            © 2025 HEXSTRIKE AI | <a 
+            © 2025 HEXSTRIKE AI | contact@0x4m4.com | <a 
               href="https://0x4m4.com" 
               target="_blank" 
               rel="noopener noreferrer"
