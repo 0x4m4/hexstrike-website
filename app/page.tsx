@@ -437,7 +437,7 @@ export default function HomePage() {
             {/* Logo */}
             <div className="flex-shrink-0">
               <a 
-                href="https://rapidapi.com/ttp-today-ttp-today-default/api/leaksapi" 
+                href="https://leak-check.net" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="block group"
@@ -457,7 +457,7 @@ export default function HomePage() {
             {/* Banner */}
             <div className="flex-shrink-0">
               <a 
-                href="https://rapidapi.com/ttp-today-ttp-today-default/api/leaksapi" 
+                href="https://leak-check.net" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="block group"
